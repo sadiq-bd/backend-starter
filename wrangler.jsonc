@@ -14,7 +14,7 @@
 		{
 			"binding": "D1",
 			"database_name": "d1-prod",
-			"database_id": "51c7b5ec-d9fb-5345-4645-cb4017fd2a90",
+			"database_id": "d1_uuid_here",
 			"migrations_dir": "./src/lib/database/d1/migrations"
 		}
 	],

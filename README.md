@@ -247,3 +247,9 @@ import myFeature from "@/features/my-feature";
 ## License
 
 MIT
+
+
+## Credits
+
+- [sadiq-bd](https://github.com/sadiq-bd)
+
