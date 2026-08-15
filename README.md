@@ -50,7 +50,7 @@ src/
 │       ├── formatters.ts         # Number formatting
 │       ├── json.ts               # JSON response helpers
 │       ├── remote.ts             # Client IP / connection info
-│       ├── session.ts             # JWT based encrypted session
+│       ├── session.ts            # JWT based encrypted session
 │       └── sqlite.ts             # SQLite column helpers (timestamp)
 ├── types/
 │   ├── env.ts                    # Env bindings interface

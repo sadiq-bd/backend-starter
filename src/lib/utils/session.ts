@@ -25,8 +25,8 @@ const COOKIE_NAME = "__Host-app_session";
 
 const DEFAULT_TTL = 60 * 60 * 24 * 7; // 7 days
 
-const ISSUER = "your-app";
-const AUDIENCE = "your-app";
+const ISSUER = "x-app";
+const AUDIENCE = "x-app";
 
 /*
 |--------------------------------------------------------------------------
@@ -482,4 +482,3 @@ export const sessionMiddleware:
             await next();
         },
     );
-    
