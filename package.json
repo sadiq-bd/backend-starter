@@ -12,6 +12,7 @@
 		"typecheck": "bunx tsc --noEmit"
 	},
 	"dependencies": {
+		"@hono/cloudflare-workers": "^1.0.1",
 		"drizzle-orm": "^0.45.4",
 		"hono": "^5.0.3",
 		"jose": "^6.3.1",
@@ -23,6 +24,6 @@
 		"@types/node": "^26.6.12",
 		"drizzle-kit": "^0.31.11",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.174.0"
+		"wrangler": "^4.175.0"
 	}
 }
